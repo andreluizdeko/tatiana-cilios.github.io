@@ -1,0 +1,33 @@
+# ============================================
+# Tatiana Ryba Beauty Artist - Jekyll Config
+# ============================================
+
+title: Tatiana Ryba Beauty Artist
+tagline: Extensão de Cílios, Sobrancelhas, Maquiagem e Penteados
+description: >-
+  Realce sua beleza com extensão de cílios, design de sobrancelhas, maquiagem
+  profissional e penteados em Fazenda Rio Grande. Mais de 3.000 atendimentos realizados.
+
+url: "https://tatianaryba.com.br"
+baseurl: ""
+
+author: Tatiana Ryba
+lang: pt_BR
+
+# Build settings
+markdown: kramdown
+permalink: pretty
+
+# Exclude from processing
+exclude:
+  - Gemfile
+  - Gemfile.lock
+  - README.md
+  - .gitignore
+
+# Defaults
+defaults:
+  - scope:
+      path: "assets/images"
+    values:
+      image: true
